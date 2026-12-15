@@ -1,0 +1,17 @@
+/*
+ Theme Name: Portal Yayasan Child
+ Template: twentytwentyfive
+ Description: Child theme kustom untuk website profil dan berita lembaga.
+ Version: 1.0.0
+*/
+
+/* Kustomisasi CSS3 */
+.badge-yayasan {
+    display: inline-block;
+    background-color: #059669;
+    color: #ffffff;
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
